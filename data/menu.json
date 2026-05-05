@@ -1,0 +1,38 @@
+[
+    {
+        "name": "In a Pickle",
+        "description": "Double smash patty, American cheese, extra pickles, diced onion, and Bun Sauce on a brioche bun",
+        "price": 9.99,
+        "image": "https://placehold.co/400x300?text=In+a+Pickle"
+    },
+    {
+        "name": "Cheddar Late Than Never",
+        "description": "Beef patty, pulled pork, aged cheddar, crispy onion strings, and smoky BBQ sauce",
+        "price": 12.99,
+        "image": "https://placehold.co/400x300?text=Cheddar+Late+Than+Never"
+    },
+    {
+        "name": "Lettuce Celebrate",
+        "description": "Black bean patty, pepper jack, avocado, roasted red pepper, and chipotle aioli",
+        "price": 10.99,
+        "image": "https://placehold.co/400x300?text=Lettuce+Celebrate"
+    },
+    {
+        "name": "Jalapeño Business",
+        "description": "Beef patty, ghost pepper cheese, jalapeños, habanero slaw, and ghost sauce",
+        "price": 11.99,
+        "image": "https://placehold.co/400x300?text=Jalapeno+Business"
+    },
+    {
+        "name": "Mush-Have",
+        "description": "Beef patty, gruyère, wild mushroom blend, arugula, and truffle aioli on a pretzel bun",
+        "price": 13.99,
+        "image": "https://placehold.co/400x300?text=Mush-Have"
+    },
+    {
+        "name": "Gouda Nuff",
+        "description": "Beef patty, gouda, caramelized onions, arugula, and garlic aioli on a brioche bun",
+        "price": 11.49,
+        "image": "https://placehold.co/400x300?text=Gouda+Nuff"
+    }
+]
