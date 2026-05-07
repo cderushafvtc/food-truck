@@ -4,7 +4,7 @@ const events = require('./data/events.json')
 
 const seed = async () => {
     try {
-        // Seed menu items
+        // Seed the food menu items
         const menuCollection = await getCollection('food-truck', 'menu')
         await menuCollection.deleteMany({})
         await menuCollection.insertMany(menuItems)

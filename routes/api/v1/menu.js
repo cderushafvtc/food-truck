@@ -8,7 +8,7 @@ const getMenuCollection = async () => {
     return collection
 }
 
-// GET all menu items
+// ROUTE 1: Get all menu items from the database
 router.get('/', async (_, response) => {
     const collection = await getMenuCollection()
     const found = await collection.find().toArray()
@@ -16,7 +16,7 @@ router.get('/', async (_, response) => {
     else response.send({ error: { message: 'Could not retrieve menu items' } })
 })
 
-// GET a specific menu item by ID
+// ROUTE 2:Get a specific menu item by ID
 router.get('/:id', async (request, response) => {
     const { id } = request.params
     const collection = await getMenuCollection()
@@ -25,7 +25,7 @@ router.get('/:id', async (request, response) => {
     else response.send({ error: { message: `Could not find menu item with id: ${id}` } })
 })
 
-// POST a new menu item
+// ROUTE 3: Post a new menu item (takes name, description, price, and image URL in the request body and inserts a new menu item into database)
 router.post('/', async (request, response) => {
     const { name, description, price, image } = request.body
     const collection = await getMenuCollection()

@@ -8,7 +8,7 @@ const getEventsCollection = async () => {
     return collection
 }
 
-// GET all events
+// ROUTE 1: Get all events from the database
 router.get('/', async (_, response) => {
     const collection = await getEventsCollection()
     const found = await collection.find().toArray()
@@ -16,7 +16,7 @@ router.get('/', async (_, response) => {
     else response.send({ error: { message: 'Could not retrieve events' } })
 })
 
-// GET a specific event by ID
+// ROUTE 2: Get a specific event by ID
 router.get('/:id', async (request, response) => {
     const { id } = request.params
     const collection = await getEventsCollection()
@@ -25,7 +25,7 @@ router.get('/:id', async (request, response) => {
     else response.send({ error: { message: `Could not find event with id: ${id}` } })
 })
 
-// POST a new event
+// ROUTE 3: Post a new event (takes name, location, date, and time in the request body and inserts a new event into database)
 router.post('/', async (request, response) => {
     const { name, location, date, time } = request.body
     const collection = await getEventsCollection()

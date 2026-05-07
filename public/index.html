@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bun Intended</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        background: '#1a1a1a',
+                        surface: '#2d2d2d',
+                        primary: '#f59e0b',
+                        'primary-hover': '#d97706',
+                        'text-primary': '#f5f5f5',
+                        'text-secondary': '#a3a3a3'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-text-primary min-h-screen">
+    <header class="bg-surface border-b border-primary">
+        <div class="max-w-6xl mx-auto px-6 py-6 flex justify-between items-center">
+            <div>
+                <h1 class="text-4xl font-bold text-primary">🍔 Bun Intended</h1>
+                <p class="text-text-secondary text-sm mt-1">Serious Burgers. Silly Name.</p>
+            </div>
+            <nav>
+                <a href="/admin" class="bg-primary text-background font-semibold px-4 py-2 rounded hover:bg-primary-hover transition">Admin</a>
+            </nav>
+        </div>
+    </header>
+    <main class="max-w-6xl mx-auto px-6 py-10">
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-primary mb-8">Our Menu</h2>
+            <div id="menu-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <p class="text-text-secondary">Loading menu...</p>
+            </div>
+        </section>
+        <section>
+            <h2 class="text-3xl font-bold text-primary mb-8">Upcoming Events</h2>
+            <div id="events-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <p class="text-text-secondary">Loading events...</p>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-surface border-t border-primary mt-16">
+        <div class="max-w-6xl mx-auto px-6 py-6 text-center text-text-secondary text-sm">
+            © 2026 Bun Intended. 
+        </div>
+    </footer>
+
+    <script src="/scripts/site.js"></script>
+</body>
+</html>
